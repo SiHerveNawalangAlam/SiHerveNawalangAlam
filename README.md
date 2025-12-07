@@ -1,16 +1,15 @@
-## Hi there 👋
+Hello! I'm Jerve Guiral, a third-year Bachelor of Science in Information Technology (BSIT) student at Caraga State Cabadbaran Campus.
 
-<!--
-**SiHerveNawalangAlam/SiHerveNawalangAlam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about front end development and web development and constantly seeking opportunities to learn and apply new technologies. I thrive on solving real-world problems through code and am actively expanding my skillset in HTML, CSS, and Javascript.
 
-Here are some ideas to get you started:
+🎓 Current Status: Third-Year BSIT Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Location: Cubo Esperanza Agusan Del Sur
+
+📧 Contact: jervecute123@gmail.com
+
+
+💡 Skills & Technologies
+
+🌐 Frontend Development
+Languages: HTML5, CSS3, JavaScript
